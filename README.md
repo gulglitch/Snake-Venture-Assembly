@@ -39,4 +39,8 @@ This is a simple snake game I made using Assembly. The game runs in text mode an
 nasm snake_final.asm -o snake.com
 ```
 
+## Gameplay
+
+https://github.com/user-attachments/assets/e8f396ad-17c4-4dfe-9ff5-77b3735711e4
+
 Then run the .com file in DOS or DOSBox.
